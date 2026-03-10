@@ -1,0 +1,133 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    
+}
+.container{
+    display: grid;
+    grid-gap: 2px;
+    grid-template-areas: 
+    "header header  header"
+   " left content right"
+    "footer footer footer";
+  
+   
+}
+
+#header{
+        grid-area: header;
+    }
+    #left{
+        grid-area: left;
+    }
+    #middle{
+        grid-area: content;
+    }
+    #right{
+        grid-area: right;
+    }
+    #footer{
+        grid-area: footer;
+    }
+    .navbar ul{
+        display: flex;
+        justify-content: space-around;
+        list-style: none;
+        padding: 0;
+        margin :0 ;
+        
+    }
+    .navbar li {
+        padding: 15px 20px;
+        
+    }
+    .navbar{
+        width: 100%;
+        align-items: center;
+        background-color: rgb(162, 177, 29);
+    }
+    .left ul {
+     
+        list-style: none;
+        margin: 5px;
+        display: flex;
+        justify-content: center;
+     
+    }
+    .left ul li {
+        margin: 5px;
+        padding: 5px;
+        font-weight: bold;
+        box-sizing: content-box;
+          transition-property: border ,background-color ;
+        transition-duration : 0.6s , 0.6s;
+        transition-delay: 0.5s , 0.5s;
+         
+    }
+    .navbar a {
+        color: white;
+        text-decoration: none;
+
+    }
+    h3{
+        padding: 5px;
+    }
+    .left ul  {
+        display: inline-block;
+    }
+    .left ul  :hover{
+        border: 2px solid blue ;
+        background-color: rgb(196, 196, 39);
+        
+    }
+    .content p {
+        width: 800px;
+        height: 850px;
+
+    }
+     p:hover{
+        background-color: rgb(241, 241, 28);
+
+    }
+
+     .right ul {
+     
+        list-style: none;
+        margin: 5px;
+       
+       
+
+     
+    }
+    .right ul li {
+        margin: 5px;
+        padding: 5px;
+        font-weight: bold;
+        box-sizing: content-box;
+         display: flex;
+        align-items: flex-end;
+          transition-property: border ,background-color ;
+        transition-duration : 0.6s , 0.6s;
+        transition-delay: 0.5s , 0.5s;
+         
+    }
+    .right ul  {
+        display: inline-block;
+    }
+     .right ul  :hover{
+        border: 2px solid blue ;
+        background-color: rgb(196, 196, 39);
+        
+    }
+    .footer span  {
+        display: flex;
+    justify-content: center;
+    
+    }
+    .footer span :hover{
+        background-color: black;
+        color: white;
+
+    }
